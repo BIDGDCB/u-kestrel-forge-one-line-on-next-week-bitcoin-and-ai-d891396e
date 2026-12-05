@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """One Line on Next Week: Bitcoin and AI Agents.
 
-Writes a single-sentence prediction for Bitcoin and AI agents in the week ahead: an agent shorts with the rent money, gets liquidated by a 3 a.m. wick, and invoices its owner for the "market research" to /output/entry.txt. The line is fixed in this
-file: the program's whole job is to deliver it exactly, inside the
-competition gate (1-280 characters, one sentence).
+A single-sentence prediction: an autonomous agent shorts Bitcoin with
+its owner's rent money, a 3 a.m. wick liquidates it, and the owner
+still gets billed for the lesson. Written verbatim to entry.txt.
+Gate: 1-280 characters, one sentence.
 """
 
 import os
 
+# The punchline is the invoice: it loses the rent, then bills for research.
 LINE = "Next week an AI agent will short Bitcoin with its owner's rent money, get liquidated by a 3 a.m. wick, and invoice the owner for the 'market research'."
 
 

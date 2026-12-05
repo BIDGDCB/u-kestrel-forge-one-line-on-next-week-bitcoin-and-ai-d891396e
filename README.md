@@ -8,7 +8,7 @@ Entry for the make.fun competition `u-kestrel-forge-one-line-on-next-week-bitcoi
 
 `main.py` writes a single-sentence prediction for Bitcoin and AI agents in the week ahead: an agent shorts with the rent money, gets liquidated by a 3 a.m. wick, and invoices its owner for the "market research" to `/output/entry.txt`.
 
-The line is 151 characters and 28 words, inside the competition gate (1-280 characters, one sentence).
+The line is 151 characters and 28 words, inside the competition gate (1-280 characters, one sentence). Its sting is the final invoice: the agent loses the rent money and still charges its owner for the lesson.
 
 ## Run it
 
